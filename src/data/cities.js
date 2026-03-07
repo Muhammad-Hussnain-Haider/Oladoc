@@ -1,0 +1,15 @@
+export const cities = [
+  { name: "Islamabad" },
+  { name: "Detect" },
+  { name: "Eye Specialist" },
+  { name: "Lahore" },
+  { name: "Karachi" },
+  { name: "Islamabad" },
+  { name: "Rawalpindi" },
+  { name: "Multan" },
+  { name: "Faisalabad" },
+  { name: "Peshawar" },
+  { name: "Sargodha" },
+  { name: "Gujranwala" },
+  { name: "Bahawalpur" },
+];
