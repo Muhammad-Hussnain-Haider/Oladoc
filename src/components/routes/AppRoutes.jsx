@@ -9,7 +9,7 @@ import JAD from "../pages/JAD/JAD.jsx";
 import PAS from "../pages/ProceduresAndSurguries/PAS.jsx";
 import Medicines from "../pages/Medicines/Medicines.jsx";
 import CityDoctor from "../pages/City_Doctors/CityDoctor.jsx";
-import Admin from "../pages/dashboards/admin/admin.jsx";
+import Admin from "../components/pages/dashboards/admin/admin.jsx";
 import Patient from "../pages/dashboards/admin/Patient.jsx";
 import AdminLogin from "../pages/dashboards/admin/AdminLogin.jsx";
 import AdminSignup from "../pages/dashboards/admin/AdminSignup.jsx";
